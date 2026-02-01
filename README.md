@@ -284,12 +284,6 @@ python -m evaluation.llm_judge \
 └── README.md
 ```
 
-### Archive Folder
-
-The `archive/` folder contains legacy scripts and utilities that are not part of the main pipeline but may be useful for reference:
-- Domain-specific data ingestion scripts (HCM, SCM, Finance)
-- Utility scripts for re-embedding and data migration
-- Alternative data processing approaches
 
 ## Configuration
 
@@ -547,8 +541,4 @@ python -m evaluation.reranker_metrics
 
 ## License
 
-[Add your license here]
-
-## Contributing
-
-[Add contribution guidelines here]
+MIT
